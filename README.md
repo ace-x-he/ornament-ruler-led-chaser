@@ -6,3 +6,5 @@
 <img width="193" height="749" alt="image" src="https://github.com/user-attachments/assets/8218203a-413f-4b2c-86d8-3992f3508252" />
 Its a ruler/ornament/keychain with smd leds and a 555 timer with a io expander thing to make the leds light up. it also has a variable resistor to change the speed. Its purpose is being a cool keychain with the silkscreen art while technically being functional with the ruler markings.
 
+
+BOM is in the files, high quantities since you cant order just one from digikey or lcsc
